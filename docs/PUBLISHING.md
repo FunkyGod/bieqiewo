@@ -7,7 +7,7 @@
 | 平台 | 状态 | 链接 / 编号 | 适配包 | 备注 |
 |---|---|---|---|---|
 | TapTap Play（社区版） | ✅ 已上线 | https://play.taptap.com/p/z69a57-bieqiewo （game id `u-rn5wxhtsxa`，code `z69a57`，快照 `21ced51bf6c8c6129e05`） | `dist/taptap-play/`（928,355 B，17 文件） | check passed；初始传输估算 358,588 B；图片转 webp 压缩、注入 `tap-host-bridge.js` 与安全区样式；`game.json` 标题「别切我！食材大逃亡」、`ai:false`、`devModel:"undisclosed"`；无头 390×844 与 320×568 流程验收通过 |
-| TapTap 开发者平台 | ⏳ 审核中（宣传图 v4 已重做重提） | app_id `1214127`，版本 `V-20261226`（version_id/audit_id `1594964`）；资料页 https://developer.taptap.cn/v3/588792/app/1214127/store/update | `dist/taptap-platform/bieqiewo-h5.zip`（367,692 B，H5 package_id `992513`，竖屏 1，入口 `bieqiewo/index.html`） | 新游戏草稿创建 → H5 上传并绑定 main 槽位；图标/宣传图/方图/6 张实机截图/21.07s 实机录屏（videoId `6354983`，780×1688，全程游戏画面）上传回填；宣传图 v2（画中画手机框）与 v3（左右分屏模糊填充+副标题基础字体；1:1 标题遮挡豆腐面部）先后被人工审核驳回；v4 已重做：16:9/1:1 均为全幅统一 3D 厨房场景，标题与美术化副标题「食材大逃亡」统一为 LOGO 同款 3D 卡通字，不遮挡角色面部；v4 已上传回填并重新提审（2026-12-26 21:11:40）；小游戏广告关闭；隐私「不处理个人信息」、AI 接入声明（不提供 AIGC 服务）、适龄 8+ 均已提交（audit 47378 / 541128）；precheck passed、blockers=[]，当前 `V-20261226` 审核中 |
+| TapTap 开发者平台 | ✅ 已上线 | app_id `1214127`，版本 `V-20261226`（version_id/audit_id `1594964`）；商店页 https://www.taptap.cn/app/1214127 | `dist/taptap-platform/bieqiewo-h5.zip`（367,692 B，H5 package_id `992513`） | 历经宣传图多次驳回（画中画手机框/拼贴/遮挡、模糊填充/拼接、标题遮挡豆腐面部、副标题风格割裂），v4 重做全幅统一 3D 厨房场景 + 原版 LOGO + 同风格 3D 卡通艺术字副标题；21:11 重新提审，**21:22 审核通过并自动发布上线**（日志 `review_approved` + `published`） |
 | 小红书小工具 | ✅ 已送审·审核中 | appId `6b2fa25b8eb43600151223c6`，v1.0.0，status=1「审核中」，rejectReason 为空（2026-12-26 送审）；预览 appId `6b2f94ddfae1a5001592aefa`，二维码 `dist/xiaohongshu-publish/preview-qr.png` | `dist/bieqiewo-xhs-1.0.0.zip`（367,512 B，10 文件，根目录 `index.html`）；适配目录 `dist/xiaohongshu/` | `audit_artifact.py` PASS（0 error / 0 warning，≤10 MiB）；图片 webp、脚本外链、无网络请求/无内联脚本；zip/图标/封面已上传，用户已扫码确认预览「预览通过，可以送审」，已 `submit --confirm` 送审成功（appId `6b2fa25b8eb43600151223c6`，v1.0.0，status=1 审核中） |
 | 抖音小站 | ✅ 已投稿·审核中 | task_id `7723532451821554472`，app_id `tt32af4412ad87d88421`，版本 `0.0.1`；作品页 https://creator.douyin.com/doubridge/?task_id=7723532451821554472 | `dist/douyin/`（最终 ZIP 4,024,345 B，sha256 `b7aa821e…af9c`） | 已迁移为 Three.js r160 纯画布版：Feed/详情双场景、`CanvasTexture` HUD、安全区避让、自绘入口、离线 MP3 音效池；`check` 0 error；无头自检双 DPR 全部通过（Feed 点按→进入详情→选角→开局→拖动→暂停/继续→返回再进；结算与再来一局；详情冷启动）；平台处理成功，首屏样式 stage 3，门户已确认投稿（2026-12-26T11:10:12Z，公开） |
 | GitHub | ✅ 已开源 | https://github.com/FunkyGod/bieqiewo （MIT） | 仓库根 | 已脱敏；含源码、素材、设计原图、实机截图与发布记录；`.gitignore` 排除 `dist/`、`deliver/`、`shots/`、`node_modules/` |
@@ -89,3 +89,10 @@
 2. **TapTap 开发者平台**：宣传图 v4 已重新提审（2026-12-26 21:11:40，`V-20261226` 状态 reviewing），等待平台审核结果（素材/资质/版本审核）。
 3. **抖音小站**：已投稿，等待平台审核与上 Feed。
 4. **小红书小工具**：已送审，status=1「审核中」，等待平台审核结果。
+
+### 2026-12-27 00:00（北京时间）回查：TapTap 开发者平台已上线
+
+- TapTap 开发者平台：`get-version` 回读 app `1214127` 版本 `V-20261226`（version_id `1594964`）`status=online`「已上线」，日志 `review_approved` + `published` 时间 1798291329（北京时间 2026-12-26 21:22:09）；商店页 https://www.taptap.cn/app/1214127 HTTP 200。v4 宣传图（全幅统一 3D 厨房场景 + 原版 LOGO + 同风格 3D 卡通艺术字副标题）已通过审核。
+- 小红书小工具：appId `6b2fa25b8eb43600151223c6` 仍 v1.0.0 status=1「审核中」，rejectReason 为空。
+- 抖音小站：task `7723532451821554472` 仍处理成功/已投稿（v0.0.1），等平台审核。
+- GitHub、Cloudflare Pages、TapTap Play 均 HTTP 200。
