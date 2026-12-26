@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | TapTap Play（社区版） | ✅ 已上线 | https://play.taptap.com/p/z69a57-bieqiewo （game id `u-rn5wxhtsxa`，code `z69a57`，快照 `21ced51bf6c8c6129e05`） | `dist/taptap-play/`（928,355 B，17 文件） | check passed；初始传输估算 358,588 B；图片转 webp 压缩、注入 `tap-host-bridge.js` 与安全区样式；`game.json` 标题「别切我！食材大逃亡」、`ai:false`、`devModel:"undisclosed"`；无头 390×844 与 320×568 流程验收通过 |
 | TapTap 开发者平台 | ⏳ 审核中（宣传图已重做重提） | app_id `1214127`，版本 `V-20261226`（version_id/audit_id `1594964`）；资料页 https://developer.taptap.cn/v3/588792/app/1214127/store/update | `dist/taptap-platform/bieqiewo-h5.zip`（367,692 B，H5 package_id `992513`，竖屏 1，入口 `bieqiewo/index.html`） | 新游戏草稿创建 → H5 上传并绑定 main 槽位；图标/宣传图/方图/6 张实机截图/21.07s 实机录屏（videoId `6354983`，780×1688，全程游戏画面）上传回填；宣传图 v2 机审通过但人工审核驳回（画中画手机外框/截图嵌套、标题遮挡厨师面部），已重做 v3：纯主视觉插画全幅构图 + 原版 LOGO/标题，无手机框/截图/多余文案；v3 已上传回填并重新提审；小游戏广告关闭；隐私「不处理个人信息」、AI 接入声明（不提供 AIGC 服务）、适龄 8+ 均已提交（audit 47378 / 541128）；precheck passed、blockers=[]，当前 `V-20261226` 审核中 |
-| 小红书小工具 | ⏳ 待用户扫码确认预览后送审 | appId `6b2f94ddfae1a5001592aefa`，v1.0.0；预览链接 `xhsdiscover://miniTool/6b2f94ddfae1a5001592aefa_develop?xhsMpScreenMode=full`；二维码 `dist/xiaohongshu-publish/preview-qr.png` | `dist/bieqiewo-xhs-1.0.0.zip`（367,512 B，10 文件，根目录 `index.html`）；适配目录 `dist/xiaohongshu/` | `audit_artifact.py` PASS（0 error / 0 warning，≤10 MiB）；图片 webp、脚本外链、无网络请求/无内联脚本；zip/图标/封面已上传，preview 已生成；**送审前必须用户用小红书 App 扫码试玩并确认「预览通过，可以送审」**；submit 草稿与 dry-run 已备好（planHash 已生成） |
+| 小红书小工具 | ✅ 已送审·审核中 | appId `6b2fa25b8eb43600151223c6`，v1.0.0，status=1「审核中」，rejectReason 为空（2026-12-26 送审）；预览 appId `6b2f94ddfae1a5001592aefa`，二维码 `dist/xiaohongshu-publish/preview-qr.png` | `dist/bieqiewo-xhs-1.0.0.zip`（367,512 B，10 文件，根目录 `index.html`）；适配目录 `dist/xiaohongshu/` | `audit_artifact.py` PASS（0 error / 0 warning，≤10 MiB）；图片 webp、脚本外链、无网络请求/无内联脚本；zip/图标/封面已上传，用户已扫码确认预览「预览通过，可以送审」，已 `submit --confirm` 送审成功（appId `6b2fa25b8eb43600151223c6`，v1.0.0，status=1 审核中） |
 | 抖音小站 | ✅ 已投稿·审核中 | task_id `7723532451821554472`，app_id `tt32af4412ad87d88421`，版本 `0.0.1`；作品页 https://creator.douyin.com/doubridge/?task_id=7723532451821554472 | `dist/douyin/`（最终 ZIP 4,024,345 B，sha256 `b7aa821e…af9c`） | 已迁移为 Three.js r160 纯画布版：Feed/详情双场景、`CanvasTexture` HUD、安全区避让、自绘入口、离线 MP3 音效池；`check` 0 error；无头自检双 DPR 全部通过（Feed 点按→进入详情→选角→开局→拖动→暂停/继续→返回再进；结算与再来一局；详情冷启动）；平台处理成功，首屏样式 stage 3，门户已确认投稿（2026-12-26T11:10:12Z，公开） |
 | GitHub | ✅ 已开源 | https://github.com/FunkyGod/bieqiewo （MIT） | 仓库根 | 已脱敏；含源码、素材、设计原图、实机截图与发布记录；`.gitignore` 排除 `dist/`、`deliver/`、`shots/`、`node_modules/` |
 | Cloudflare Pages | ✅ 已部署 | https://bieqiewo.funkygod.vip （项目 `bieqiewo`，部署 `30a18a37`，HTTP 200） | `tools/build-pages.mjs` → `dist/pages/` | 连接 GitHub `FunkyGod/bieqiewo` main 自动构建；CNAME `bieqiewo.funkygod.vip` → `bieqiewo.pages.dev`（proxied）；已验证 20,935 B 页面 |
@@ -40,7 +40,7 @@
 - 素材：`dist/xiaohongshu-materials/icon.png`（512×512，PNG，474,065 B）、`cover.jpg`（900×1200，3:4，299,896 B）。
 - 已上传：pkg fileId `red_app/PRAucqAqOwIooRA0jWhuSXtk8ccfpeAsOQ9bLA9vTCcvzzs.zip`，md5 `19892d17a059a2982e039f7061bec81d`；图标 fileId `red_skill_tool_image/YkCHD_nAFSF6gEqVYUBBgciblQUrodpR0deJt7J1z7jpccc.png`；封面 fileId `red_skill_tool_image/Fr1i0990pEGZGlaFOVbMk7Bfp-YUafG3m5SBhPhAksIJz4Q.jpg`。
 - 预览已生成：appId `6b2f94ddfae1a5001592aefa`，二维码 `dist/xiaohongshu-publish/preview-qr.png`；`submit.json`（类目 `casual_game`、无额外权限、名称 9/14 字、简介 11/14 字）与 dry-run 已准备。
-- **阻塞**：按流程需用户用小红书 App 扫码体验并确认预览通过后，才能执行 `submit --confirm` 送审。
+- 送审：用户已扫码确认预览通过，已执行 `redapp submit --confirm` 成功，回执 appId `6b2fa25b8eb43600151223c6`、version `1.0.0`、status `1`「审核中」；`status` 回查 rejectReason 为空。
 
 ### 抖音小站
 - 适配源码 `dist/douyin/`（不依赖 DOM 界面）：
@@ -74,7 +74,7 @@
 - 发布适配包无头验收：TapTap Play 适配包（390×844、320×568）通过；抖音小站最终 ZIP 双 DPR 全流程、结算重开与详情冷启动通过。
 
 ## 用户需操作 / 阻塞
-1. **小红书小工具**：请用小红书 App 扫描 `dist/xiaohongshu-publish/preview-qr.png`（或打开预览链接 `xhsdiscover://miniTool/6b2f94ddfae1a5001592aefa_develop?xhsMpScreenMode=full`）试玩，确认后回复「预览通过，可以送审」，即可执行 `submit --confirm` 送审。
-2. **B站 Toy**：等待官方对账号「猫咪不吃愚」Toy CLI 资格/白名单的审核结果；本次未重复授权，未上传提审。
-3. **TapTap 开发者平台**：已提审，等待平台审核结果（素材/资质/版本审核）。
-4. **抖音小站**：已投稿，等待平台审核与上 Feed。
+1. **B站 Toy**：等待官方对账号「猫咪不吃愚」Toy CLI 资格/白名单的审核结果；本次未重复授权，未上传提审。
+2. **TapTap 开发者平台**：宣传图 v3 已重新提审，等待平台审核结果（素材/资质/版本审核）。
+3. **抖音小站**：已投稿，等待平台审核与上 Feed。
+4. **小红书小工具**：已送审，status=1「审核中」，等待平台审核结果。
