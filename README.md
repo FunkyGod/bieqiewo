@@ -2,6 +2,14 @@
 
 手机竖屏 3D 小游戏：你是案板上的一块食材（豆腐 / 金枪鱼 / 胡萝卜），凶巴巴的大厨每不到两秒就挥起菜刀砍下来。**单指左右拖动**躲开案板上亮起的刀区，撑过 **30 秒**，尽可能保住自己的体重；擦着刀边躲开还能触发「完美闪避」，攒满能量点「慢」发动刀光慢放。
 
+
+## 在线试玩与开源
+
+- **在线试玩**：https://bieqiewo.funkygod.vip
+- **TapTap Play 社区版**：https://play.taptap.com/p/z69a57-bieqiewo
+- **开源仓库**：https://github.com/FunkyGod/bieqiewo （MIT）
+- **发布记录与各平台适配**：见 `docs/PUBLISHING.md`
+
 ## 立即游玩
 
 - 手机与电脑同一 Wi-Fi：在项目目录运行 `node tools/serve.mjs`，手机浏览器打开终端提示的 `http://<电脑IP>:8080`。
