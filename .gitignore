@@ -1,0 +1,9 @@
+node_modules/
+dist/
+deliver/
+shots/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+nul

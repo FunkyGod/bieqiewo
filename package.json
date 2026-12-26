@@ -1,0 +1,24 @@
+{
+  "name": "gane_doufu",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --outfile=app.js",
+    "serve": "node tools/serve.mjs",
+    "sim": "node tools/sim.mjs",
+    "preview": "node tools/preview.mjs",
+    "responsive": "node tools/responsive.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "《别切我！》手机竖屏 3D 食材躲避小游戏（Three.js）",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}
