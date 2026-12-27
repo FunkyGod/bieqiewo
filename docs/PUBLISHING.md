@@ -101,3 +101,10 @@
 
 - 小红书小工具：redapp 实时查询 appId `6b2fa25b8eb43600151223c6` v1.0.0，`status=2`「已发布」，`rejectReason` 为空。
 - 至此《别切我！— 食材大逃亡》主要平台均已上线/发布：TapTap Play（https://play.taptap.com/p/z69a57-bieqiewo ）、TapTap 开发者平台（https://www.taptap.cn/app/1214127 ）、Cloudflare Pages（https://bieqiewo.funkygod.vip ）、小红书小工具、GitHub（https://github.com/FunkyGod/bieqiewo ）；抖音小站 task `7723532451821554472` 已投稿审核中；仅 B站 Toy 受账号 Toy CLI 白名单限制（TOY_AUTH_DENIED），等平台资格审核。
+
+### 2026-12-27 15:00（北京时间）回查
+
+- 小红书小工具：appId `6b2fa25b8eb43600151223c6` 仍 status=2「已发布」。
+- 抖音小站：task `7723532451821554472` 仍处理成功/已投稿（v0.0.1），无新增驳回或异常。
+- TapTap Play、TapTap 开发者平台（1214127）、Cloudflare Pages（bieqiewo.funkygod.vip）、GitHub 均正常（HTTP 200）。
+- B站 Toy：`toy_status` 仍 `logged_in=false`，待官方白名单资格。
