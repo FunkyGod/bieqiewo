@@ -108,3 +108,7 @@
 - 抖音小站：task `7723532451821554472` 仍处理成功/已投稿（v0.0.1），无新增驳回或异常。
 - TapTap Play、TapTap 开发者平台（1214127）、Cloudflare Pages（bieqiewo.funkygod.vip）、GitHub 均正常（HTTP 200）。
 - B站 Toy：`toy_status` 仍 `logged_in=false`，待官方白名单资格。
+
+### 2026-12-27 18:00（北京时间）回查
+
+- 小红书 appId `6b2fa25b8eb43600151223c6` 仍已发布；抖音小站 task `7723532451821554472` 仍已投稿（v0.0.1）；TapTap、Cloudflare 均 HTTP 200；B站 Toy 仍 `logged_in=false`。
