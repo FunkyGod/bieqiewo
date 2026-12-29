@@ -135,3 +135,8 @@
 - 广告开关：`get-module package` → `miniapp_ad_enabled.current_value="false"`（revision `1639287`）→ `save-changes`（expected `"false"`，value `true`，dry-run→`--yes`）→ `updated_fields=[miniapp_ad_enabled]`、`stale=[]`；回读 `current_value="true"`、revision `1639287`；`development integrate ads --check` 复检 `check_status=completed`、`ads.status=active`、`selected_space_id=1065042`；
 - 预检/提审：`prepare-review-snapshot` → ready/revision `1639287`；`precheck-review`（release_schedule immediate）→ `preaudit_status=passed`、`preaudit_passed=true`、`blockers=[]`，warnings 仅 `QUALIFICATION_FACTS_UNCONFIRMED`；`submit-review --yes`（idempotency `bieqiewo-ad-submit-20261229`）→ `audit_id=1639287`、`status=reviewing`；`get-version V-20261229` 回读 `status=reviewing`「审核中」、日志 `draft_created` + `review_submitted`（1798553447）；
 - 线上现状：当前线上版本仍为 `V-20261226`（version_id `1594964`，package `992513`，`miniapp_ad_enabled=false` 旧包）；`V-20261229` 尚未过审上线，因此激励视频尚未在线上生效，不宣称已有广告收益；回执文件在 `dist/taptap-platform/ad-*.json`。
+
+
+### 2026-12-30 07:35（北京时间）回查
+
+- 《别切我！》TapTap 开发者平台 V-20261229（audit 1639287，含激励视频广告）已上线；小红书已发布；抖音仍已投稿；站点正常。
